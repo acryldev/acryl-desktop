@@ -1,6 +1,7 @@
 > **这是早期的 ACRYL 桌面版，已被取代。** 它连同历史一起保留在这里以供参考，不再开发。请使用 **ACRYL Control Center**
 > （[下载](https://github.com/acrylblends/63-acryl-control-center/releases/latest)）和 **ACRYL ADE**
-> （[下载](https://github.com/acrylblends/05-acryl-ade/releases/latest)）。安装了 Node.js 时，`npx acryl --gui` 会在窗口中打开 Control Center。
+> （[下载](https://github.com/acrylblends/05-acryl-ade/releases/latest)）。安装了 Node.js 时，`npx acryl --gui` 会在窗口中打开 Control Center；
+> macOS 或 Linux 上装有 Homebrew 时，`brew install acryl` 后运行 `acryl --gui` 效果相同（[公式页面](https://formulae.brew.sh/formula/acryl)，`brew upgrade acryl` 用来更新）。
 > 旧的安装包仍在 [acryldev/acryl](https://github.com/acryldev/acryl/releases) 的发布中。
 
 # DSH Desktop
